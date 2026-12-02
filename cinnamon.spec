@@ -2,13 +2,13 @@
 
 Name:           cinnamon
 Version:        6.8.4
-Release:        1
+Release:        2
 Summary:        Window management and application launching for Cinnamon
 
 Group:          Graphical desktop/Cinnamon
 # cinnamon-menu-editor is LGPLv2+
 License:        GPLv2+ and LGPLv2+
-URL:            https://cinnamon.linuxmint.com
+URL:            https://github.com/linuxmint/cinnamon
 
 Source0:        https://github.com/linuxmint/cinnamon/archive/%{version}/%{name}-%{version}.tar.gz
 Source3:        polkit-cinnamon-authentication-agent-1.desktop
