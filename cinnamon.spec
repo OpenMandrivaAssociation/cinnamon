@@ -1,8 +1,8 @@
 %global __requires_exclude ^typelib\\(ICal\\) = 3\\.0$
 
 Name:           cinnamon
-Version:        6.8.4
-Release:        2
+Version:        6.8.5
+Release:        1
 Summary:        Window management and application launching for Cinnamon
 
 Group:          Graphical desktop/Cinnamon
